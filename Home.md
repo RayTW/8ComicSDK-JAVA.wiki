@@ -1,1 +1,1 @@
-[8ComicSDK-JAVA-v1.1.6-jdoc](https://raytw.github.io/8ComicSDK-JAVA/1.1.6/)
+[8ComicSDK-JAVA-v1.2.1-jdoc](https://raytw.github.io/8ComicSDK-JAVA/1.2.1/)
